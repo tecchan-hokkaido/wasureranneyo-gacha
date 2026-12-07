@@ -4,44 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="忘れらんねえよガチャ">
-<meta property="og:description" content="踏んだら忘れらんねえよ。何が出るかはお楽しみ。">
-<meta name="twitter:card" content="summary">
 <title>忘れらんねえよガチャ</title>
-<style>
-body {
-  background: #171717;
-  color: white;
-  font-family: sans-serif;
-  text-align: center;
-  padding: 60px 15px;
-}
-h1 { font-size: 32px; }
-p { color: #ccc; }
-button {
-  background: #e73535;
-  color: white;
-  border: none;
-  border-radius: 12px;
-  padding: 20px 35px;
-  font-size: 20px;
-  font-weight: bold;
-  cursor: pointer;
-  margin-top: 25px;
-}
-button:hover { background: #ff5555; }
-</style>
 </head>
 <body>
-
-<h1>忘れらんねえよガチャ</h1>
-<p>踏んだら忘れらんねえよ。</p>
-<p>何が出るかはお楽しみ。</p>
-
-<button onclick="playRandom()">
-  ガチャを回す！
-</button>
-
 <script>
 const videos = [
   "aRiVUVNUhIs",
@@ -50,14 +15,13 @@ const videos = [
   "z993cC5h14s"
 ];
 
-function playRandom() {
-  const video = videos[
-    Math.floor(Math.random() * videos.length)
-  ];
-  window.location.href =
-    "https://www.youtube.com/watch?v=" + video;
-}
-</script>
+const video = videos[
+  Math.floor(Math.random() * videos.length)
+];
 
+window.location.replace(
+  "https://www.youtube.com/watch?v=" + video
+);
+</script>
 </body>
 </html>
